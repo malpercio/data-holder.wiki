@@ -1,6 +1,4 @@
-# data-holder
-
-# Table of contents
+# Contents of this page
 1. [About this package](#about-this-package)
 1. [Installation](#installation)
 2. [Quick word](#quick-word)
