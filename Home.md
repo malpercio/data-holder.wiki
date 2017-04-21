@@ -1,16 +1,6 @@
 # data-holder
 A NodeJS package that provides asynchronous implementations for some data structures, with the flexibility needed in this cruel world divided by callbacks and promises.
 
-## Table of Contents
-1. [Installation](#installation)
-2. [Quick word](#quick-word)
-3. [A few more about how to import](#important)
-4. [Synchonous](#semi-synchronous)
-5. [Callbacks](#callbacks)
-6. [Node Promises](#node-promises)
-7. [External Promises](#external-promises)
-8. [More ways to import](#important)
-
 ## Installation
 
 ```
