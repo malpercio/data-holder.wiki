@@ -6,7 +6,7 @@
 1. [Filter](#filter)
 1. [Reduce](#reduce)
 
-There are some methods available in every data structure. For sake of repetition, we'll ignore their specification in each structure, giving only a link to this page. Also, note that if you're using a custom order in a structure, it will be kept.
+There are some methods available in every [data strcuture](https://github.com/malpercio/data-holder/wiki/Structures/). For sake of repetition, we'll ignore their specification in each structure, giving only a link to this page. Also, note that if you're using a custom order in a structure, it will be kept.
 
 ## Map
 
