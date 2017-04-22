@@ -6,7 +6,7 @@
 
 ## CompareTo
 
-There's a mention of a `compareTo` function. If you've used Java, just do the same you'd do. If you have no idea what ?m talking about, keep reading.
+There's a mention of a `compareTo` function in the [Structures page](https://github.com/malpercio/data-holder/wiki/Structures/). If you've used Java, just do the same you'd do. If you have no idea what ?m talking about, keep reading.
 `compareTo` receives two elements and compares them (wow much amaze such complications). There are three cases:
 
 ```js
